@@ -1,0 +1,28 @@
+🔹 Step 3: Create the src folder and your component file
+
+Inside your project folder, make this structure:
+
+Folder-Name/
+ ┣ dist (will be added  by tsup when we will build the package -later)
+ ┣ node_modules
+ ┣ src/
+ ┃ ┣ global.d.ts (will be needed for styles.css importing in the package - if any)
+ ┃ ┣ main-component.tsx (your main component of the package for eg: infinite-scroll.tsx)
+ ┃ ┣ styles.css (if any)
+ ┃ ┗ index.ts (main entry point)
+ ┣ package.json
+ ┣ package-lock.json
+ ┣ License
+ ┣ README.md
+ ┣ .npmignore
+ ┣ tsconfig.json
+ ┣ tsup.config.ts
+
+ Paste this in global.d.ts ->
+
+  declare module "*.css" {
+  const content: string;
+  export default content;
+}
+
+This makes the css files used in the package as string so that it can be dynamically inserted in the component

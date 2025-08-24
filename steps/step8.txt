@@ -1,0 +1,16 @@
+🔹 Step 8: Upload your package to npm
+
+1. Go to https://www.npmjs.com/ 
+Login (if not already make an account)
+
+2. Come to package terminal 
+npm login (if not alrrady logged in the editor)
+after verification write npm whoami to check if you are logged in  - it should show you your username
+
+3. Build you package for the final time
+npm run build
+
+4. Upload to npm
+npm publish --access public
+
+and that's it your package will be uploaded (if there are no errors or name conflicts)

@@ -1,0 +1,43 @@
+🔹 Step 5: Update package.json
+
+{
+  "name": "your_package_name",                // npm package name (must be unique on npm)
+  "version": "1.0.0",
+  "description": "single line description for your package",
+  "main": "dist/index.cjs",                 // CommonJS entry
+  "module": "dist/index.mjs",               // ES module entry
+  "types": "dist/index.d.ts",               // TypeScript definitions
+  "files": [
+    "dist",
+    "styles.css"
+  ]                        // only publish dist folder and styles file
+  "scripts": {
+    "build": "tsup && cpy src/styles.css dist", 
+    // this will make the dist folder and make a src folde rin dist and paste styles.css file in it
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    // add keywords matching your package for eg:
+    "react",
+    "infinite-scroll",
+    "scroll",
+    "react-component",
+    "custom-scroll",
+    "easy"
+  ],
+  "author": "Your Name",
+  "license": "MIT",                         // MIT is common for open-source libs
+  "peerDependencies": {                     // what user must have before using your package
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {                      // devDependencies of your package (comes from downloading other packages)
+    "@types/react": "^19.1.11",
+    "@types/react-dom": "^19.1.7",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
+
+
+Update package-lock.json with your_package_name and your name and license 

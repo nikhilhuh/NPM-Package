@@ -1,0 +1,17 @@
+🔹 Step 7: Test your package
+
+1. Run build in the terminal (project root)
+npm run build
+
+2. Link the package with the other project to test
+
+npm link 
+in the package terminal root folder
+
+npm link infinite-scroll
+in the other project you want to test it 
+
+3. Now test it and if any changes do it in the package main_component or styling and then run again npm run build
+This will automatically update the package installed in the other project , if not then again follow the second process.
+
+Do this till you are satisfied by the package performance.

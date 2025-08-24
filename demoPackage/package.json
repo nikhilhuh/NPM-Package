@@ -1,0 +1,36 @@
+{
+  "name": "nikhilhuh-demo",
+  "version": "1.0.0",
+  "description": "A demo package to show how to create and publish npm packages.",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "style.css"
+  ],
+  "scripts": {
+    "build": "tsup && cpy src/style.css dist",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "react",
+    "demo",
+    "package",
+    "react-component",
+    "easy"
+  ],
+  "author": "Nikhil Tiwari",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.11",
+    "@types/react-dom": "^19.1.7",
+    "cpy-cli": "^6.0.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}

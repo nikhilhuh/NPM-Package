@@ -1,0 +1,14 @@
+🔹 Step 1: Choose Project Type
+
+Since this is a package (library) and not a full React app, you don’t need Vite or CRA. Those are for apps.
+👉 For a library, you want a bundler + transpiler setup that makes your code work across different projects.
+
+Common options:
+
+1. tsup (fast, simple for TS/JS libraries ✅ recommended)
+
+2. rollup (classic, more config-heavy)
+
+3. webpack (overkill for a small package)
+
+I recommend: TypeScript + tsup (even if you write JS, it works).

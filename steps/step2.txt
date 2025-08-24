@@ -1,0 +1,47 @@
+🔹 Step 2: Setup Your Project
+
+1. Make a new folder
+mkdir react-infinite-scroll
+cd react-infinite-scroll
+npm init -y
+
+2. Install dependencies
+npm install react react-dom
+npm install -D typescript tsup @types/react @types/react-dom
+
+3. Add TypeScript config
+npx tsc --init
+
+In tsconfig.json, set:
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "jsx": "react-jsx",
+    "declaration": true,
+    "outDir": "dist",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true
+  },
+  "include": ["src"],
+  "exclude": ["dist", "node_modules"]
+}
+
+4. Add tsup config (tsup.config.ts) in project root
+
+import { defineConfig } from "tsup";
+export default defineConfig({
+  entry: ["src/index.tsx"],
+  format: ["cjs", "esm"],
+  dts: true,
+  sourcemap: true,
+  clean: true,
+  minify: true,
+  loader: {
+    ".css": "text"
+  }
+});
+

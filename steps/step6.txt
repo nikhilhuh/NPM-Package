@@ -1,0 +1,190 @@
+🔹 Step 6: Update these files 
+
+License ->
+MIT License
+
+Copyright (c) 2025 Your name
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+.npmignore ->
+# dependencies
+/node_modules
+/package-lock.json
+
+# build tools & configs
+/tsconfig.json
+/tsup.config.ts
+
+# source code (only ship built files)
+src/
+/global.d.ts
+
+# logs & misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# IDE & editor
+.vscode/
+.idea/
+.DS_Store
+
+# tests
+/__tests__/
+/coverage/
+/*.test.ts
+/*.test.tsx
+
+Update README.md with all data you want to show to the users , for eg:
+# nikhilhuh-infinite-scroll
+
+[![npm version](https://img.shields.io/npm/v/nikhilhuh-infinite-scroll.svg)](https://www.npmjs.com/package/nikhilhuh-infinite-scroll)
+[![npm downloads](https://img.shields.io/npm/dm/nikhilhuh-infinite-scroll.svg)](https://www.npmjs.com/package/nikhilhuh-infinite-scroll)
+[![license](https://img.shields.io/npm/l/nikhilhuh-infinite-scroll.svg)](LICENSE)
+
+A lightweight and customizable infinite scrolling component for React.  
+Easily create smooth, continuous horizontal scrolling carousels with support for text, images, or any custom content.
+
+---
+
+## Features
+
+- 🚀 Simple and lightweight  
+- 🎨 Supports any custom content (text, images, components)  
+- 🔁 Smooth infinite scrolling without flicker  
+- ⏸️ Pause on hover  
+- ↔️ Scroll in both directions (left or right)  
+- ⚡ Built with TypeScript  
+
+---
+
+## Installation
+
+You can install the package using npm:
+```bash
+npm install nikhilhuh-infinite-scroll
+```
+
+
+---
+
+## Usage
+
+```tsx
+import InfiniteScroll from "nikhilhuh-infinite-scroll";
+
+function App() {
+  const images = [
+    "https://picsum.photos/id/1015/300/200",
+    "https://picsum.photos/id/1025/300/200",
+    "https://picsum.photos/id/1035/300/200",
+    "https://picsum.photos/id/1045/300/200",
+    "https://picsum.photos/id/1055/300/200",
+    "https://picsum.photos/id/1065/300/200",
+    "https://picsum.photos/id/1075/300/200",
+  ];
+
+  return (
+    <InfiniteScroll>
+      {images.map((src, idx) => (
+        <img
+          key={idx}
+          src={src}
+          alt={`random-${idx}`}
+        />
+      ))}
+    </InfiniteScroll>
+  );
+}
+
+export default App;
+```
+
+---
+
+## Props
+
+<table>
+  <thead>
+    <tr>
+      <th>Prop</th>
+      <th>Type</th>
+      <th>Default</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>duration</code></td>
+      <td><code>number</code></td>
+      <td><code>30</code></td>
+      <td>Controls the duration of the animation ( higher duration = slower animation).</td>
+    </tr>
+    <tr>
+      <td><code>direction</code></td>
+      <td><code>"left"</code> | <code>"right"</code></td>
+      <td><code>"left"</code></td>
+      <td>Sets the scroll direction.</td>
+    </tr>
+    <tr>
+      <td><code>pauseOnHover</code></td>
+      <td><code>boolean</code></td>
+      <td><code>false</code></td>
+      <td>Pauses scrolling when hovered.</td>
+    </tr>
+    <tr>
+      <td><code>className</code></td>
+      <td><code>string</code></td>
+      <td><code>""</code></td>
+      <td>Add custom class names for styling.</td>
+    </tr>
+    <tr>
+      <td><code>style</code></td>
+      <td><code>React.CSSProperties</code></td>
+      <td><code>{}</code></td>
+      <td>Inline styles for the container.</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Example with Props
+
+```tsx
+<InfiniteScroll
+  duration={20}
+  direction="right"
+  pauseOnHover={false}
+  className="my-scroll"
+  style={{ height: "250px", background: "#f9f9f9" }}
+>
+  <p>🚀 Infinite Scroll is awesome!</p>
+  <p>✨ Smooth and lightweight</p>
+  <p>⚡ Built with TypeScript</p>
+</InfiniteScroll>
+```
+
+---
+
+## License
+
+MIT © 2025 Nikhil Tiwari

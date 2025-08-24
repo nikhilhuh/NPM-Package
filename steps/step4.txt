@@ -1,0 +1,17 @@
+🔹 Step 4: Add the main component and Make the index.tsx as entry point
+
+Write the component just like normal react component with all props and whatever you wish it to be.
+Add styling files and import it in the component.
+You cannot check it by opening it in dev so it would be better if have already made the component in a react project and just paste it here.
+
+index.tsx will only have this ->
+
+import main_component from "./main-component";
+
+export default main_component;
+export { main_component };
+
+By this way users will be able to import it as default or named , for eg:
+import { main_component } from "your_package_name";
+or
+import main_component from "your_package_name";
